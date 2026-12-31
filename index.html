@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>30 Reasons Why I Love You, Aduke ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100dvh;overflow-x:hidden;display:grid;place-items:center;padding:4.5rem .7rem 2rem;text-align:center;color:#fff;font:1.05rem/1.6 'Playfair Display',Georgia,serif;background:radial-gradient(circle at 50% 20%,#c2185b,#6d0a2e 55%,#2a0313)}
+h1,h2{font-family:'Dancing Script',cursive;line-height:1.2;text-shadow:0 0 18px #ff80ab}
+h1{font-size:3rem}h2{font-size:2.2rem}
+p{margin:1rem auto;max-width:28rem}
+section{display:none;width:100%;max-width:30rem;position:relative;z-index:1}
+section.on{display:block;animation:in .8s ease}
+@keyframes in{from{opacity:0;transform:translateY(20px) scale(.96)}}
+button{font:700 1rem 'Playfair Display',Georgia,serif;padding:.8rem 1.5rem;margin:.4rem;border:0;border-radius:3rem;color:#8a0c3c;background:#fff;box-shadow:0 0 20px #ff6fa5;cursor:pointer}
+button:disabled{opacity:.4}
+.glow{animation:glow 1.6s infinite}
+@keyframes glow{50%{transform:scale(1.06);box-shadow:0 0 38px #ff8fbc}}
+#card{position:relative;width:100%;max-width:400px;aspect-ratio:100/94;margin:.5rem auto}
+#card svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 16px #ff6fa5)}
+#text{position:absolute;left:15%;right:15%;top:17%;height:48%;display:grid;place-content:center;color:#7a0b35;font-size:clamp(.88rem,4vw,1.08rem);line-height:1.45}
+.pop{animation:in .6s ease}
+progress{width:80%;height:8px;accent-color:#ff8fbc}
+#tools{position:fixed;top:.5rem;right:.5rem;z-index:3}
+#tools button{font-size:.8rem;padding:.45rem .8rem}
+.float{position:fixed;bottom:-10vh;pointer-events:none;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-120vh) rotate(40deg);opacity:0}}
+#loader{position:fixed;inset:0;z-index:5;display:grid;place-content:center;background:#2a0313;font-size:4rem;transition:opacity .6s}
+#loader span{animation:glowb .8s infinite}
+@keyframes glowb{50%{transform:scale(1.35)}}
+#loader span{display:block}
+</style>
+</head>
+<body>
+<div id="loader"><span>💗</span></div>
+<div id="tools"><button id="play">▶ Music</button><button id="mute">🔊 Mute</button></div>
+
+<section id="welcome" class="on">
+  <h1>Hey Aduke, ❤️</h1>
+  <p>I made something special for you. Every word on this page comes straight from my heart.</p>
+  <button class="glow" id="open">Open My Heart 💗</button>
+</section>
+
+<section id="reasons">
+  <h2>30 Reasons Why I Love You, Aduke ❤️</h2>
+  <div id="card">
+    <svg viewBox="0 0 100 94" aria-hidden="true"><path fill="#fff0f5" d="M50 92C20 72 1 52 1 29 1 12 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 26 10 26 27 0 23-19 43-49 63z"/></svg>
+    <div id="text" aria-live="polite"></div>
+  </div>
+  <p id="count"></p>
+  <progress id="bar" max="30"></progress><br>
+  <button id="prev">← Previous</button><button id="next">Next →</button>
+</section>
+
+<section id="final">
+  <h2>AND FINALLY, MY ADUKE... ❤️</h2>
+  <p>30 reasons are not enough to explain how much you mean to me. I could write a thousand more and still not finish. You are special to me in ways words cannot explain. Thank you for being you. I hope you never forget how much you are loved.</p>
+  <p><em>Forever grateful to have you in my world. ❤️</em></p>
+  <button class="glow" id="love">I LOVE YOU, ADUKE 💍</button>
+  <h2 id="forever" hidden>You're my favourite person. Always and forever. ❤️</h2>
+  <button id="restart">↻ Restart</button>
+</section>
+
+<script>
+const R = [
+"I love you because you make my world brighter just by being in it.",
+"I love your beautiful smile; it can turn my worst day into a good one.",
+"I love the way you make me feel special without even trying.",
+"I love your beautiful heart and the kindness you carry inside you.",
+"I love the happiness I feel whenever I see your name on my phone.",
+"I love talking to you, even when we have absolutely nothing to talk about.",
+"I love how you make ordinary moments feel extraordinary.",
+"I love your beautiful face, especially when you're smiling.",
+"I love the peace I feel whenever I'm with you.",
+"I love how you make me look forward to tomorrow.",
+"I love your little habits and the small things that make you uniquely you.",
+"I love how you can make me smile without even knowing it.",
+"I love the sound of your voice; I could listen to you all day.",
+"I love how beautiful you are, both inside and outside.",
+"I love the way you occupy my thoughts even when we're apart.",
+"I love how being around you makes everything feel better.",
+"I love your laughter; it's one of my favourite sounds.",
+"I love how special you make our little moments together.",
+"I love that I can be myself around you.",
+"I love how you inspire me to become a better person.",
+"I love the excitement I get whenever I know I'm going to see you.",
+"I love how even a simple message from you can make my day.",
+"I love your imperfections because they are part of what makes you Aduke.",
+"I love the memories we've created and the beautiful ones still waiting for us.",
+"I love how you make my heart feel things words sometimes cannot explain.",
+"I love that out of all the people in this world, you're the one I want to share my happiness with.",
+"I love dreaming about all the beautiful experiences we could share together.",
+"I love you because you are not just someone special to me; you're someone I genuinely cherish.",
+"I love you for being Aduke. Nobody else could ever be you.",
+"I love you because, even after writing 29 reasons, my heart still has so much more to say."
+];
+const $ = (id) => document.getElementById(id);
+let i = 0, audio, master, timer, note = 0, muted = false;
+
+function page(id) {
+  document.querySelectorAll("section").forEach((s) => s.classList.toggle("on", s.id === id));
+  scrollTo(0, 0);
+}
+function draw() {
+  const t = $("text");
+  t.textContent = R[i];
+  t.classList.remove("pop"); void t.offsetWidth; t.classList.add("pop");
+  $("count").textContent = "Reason " + (i + 1) + " of 30";
+  $("bar").value = i + 1;
+  $("prev").disabled = i === 0;
+  $("next").textContent = i === 29 ? "My surprise 💝" : "Next →";
+  burst(4);
+}
+function heart(symbol) {
+  const h = document.createElement("span");
+  h.className = "float";
+  h.textContent = symbol || ["💗", "❤️", "💕", "✨"][Math.floor(Math.random() * 4)];
+  h.style.left = Math.random() * 92 + "vw";
+  h.style.fontSize = 14 + Math.random() * 22 + "px";
+  h.style.animationDuration = 5 + Math.random() * 6 + "s";
+  h.onanimationend = () => h.remove();
+  document.body.append(h);
+}
+function burst(n) { for (let k = 0; k < n; k++) setTimeout(heart, k * 70); }
+setInterval(heart, 600);
+
+// An original soft tune, generated in the browser
+function tone() {
+  const tune = [262, 330, 392, 494, 440, 349, 392, 330, 294, 349, 440, 392];
+  const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+  o.frequency.value = tune[note++ % tune.length];
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(.12, t + .05);
+  g.gain.exponentialRampToValueAtTime(.001, t + 1.4);
+  o.connect(g).connect(master);
+  o.start(t); o.stop(t + 1.5);
+}
+function music(on) {
+  if (!audio) {
+    audio = new (window.AudioContext || window.webkitAudioContext)();
+    master = audio.createGain();
+    master.gain.value = muted ? 0 : 1;
+    master.connect(audio.destination);
+  }
+  audio.resume();
+  clearInterval(timer);
+  timer = on ? setInterval(tone, 550) : null;
+  $("play").textContent = on ? "⏸ Music" : "▶ Music";
+}
+$("play").onclick = () => music(!timer);
+$("mute").onclick = () => {
+  muted = !muted;
+  if (master) master.gain.value = muted ? 0 : 1;
+  $("mute").textContent = muted ? "🔇 Unmute" : "🔊 Mute";
+};
+$("open").onclick = () => { music(true); page("reasons"); draw(); };
+$("next").onclick = () => {
+  if (i < 29) { i++; draw(); } else { page("final"); burst(30); }
+};
+$("prev").onclick = () => { if (i > 0) { i--; draw(); } };
+$("love").onclick = () => { $("forever").hidden = false; burst(60); };
+$("restart").onclick = () => { i = 0; $("forever").hidden = true; page("welcome"); };
+setTimeout(() => {
+  $("loader").style.opacity = 0;
+  setTimeout(() => $("loader").remove(), 600);
+}, 1200);
+</script>
+</body>
+</html>
